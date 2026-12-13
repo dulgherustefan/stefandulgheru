@@ -11,7 +11,7 @@ export default function Home() {
       <Hero />
 
       <Section id="work" title="Selected work">
-        <RowList items={work} />
+        <RowList items={work} limit={3} />
       </Section>
 
       {/* "and", not "&": Silkscreen's ampersand reads as a "$" at this size. */}
