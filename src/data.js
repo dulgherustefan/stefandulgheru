@@ -65,7 +65,7 @@ export const work = [
     name: "4seen",
     stat: "Prototype",
     sub: "HackStage 2026",
-    desc: "Command center that spots emergencies in festival crowds using the cameras a festival already has. It detects falls, fights, dangerous crushes and help signals in real time, then sends the nearest medic on the fastest route around the crowd; an operator confirms every alert. Runs on one GPU laptop, with faces blurred and no facial recognition. Built in 24 hours with team San Francisco for HackStage's Live & Festivals challenge; I built the whole technical side.",
+    desc: "Spots falls, fights and dangerous crushes on a festival's existing cameras and sends the nearest medic on the fastest route. Runs on one laptop, faces blurred. Built in 24 hours with team San Francisco; I did the whole technical side.",
     links: [{ label: "code", href: "https://github.com/Circiii/Hackstage_SanFrancisco" }],
   },
   {
@@ -73,7 +73,7 @@ export const work = [
     name: "Solway",
     stat: "Demo",
     sub: "NASA Space Apps 2026",
-    desc: "Decision aid for astronauts on foot on Mars when something goes wrong and Earth is 22 minutes away. It plans walking routes to shelter on real HiRISE terrain, stress-tests each one with Monte Carlo runs of a suited walker (pace, heat, oxygen, falls, radiation dose) and shows the crew where to go and what is left on arrival. Built for NASA Space Apps 2026, Martian Map challenge, with team San Francisco; I built the whole technical side.",
+    desc: "Tells astronauts on foot on Mars where to walk when something goes wrong and Earth is 22 minutes away. Plans routes to shelter on real terrain and stress-tests each with Monte Carlo runs. Built with team San Francisco; I did the whole technical side.",
     links: [
       { label: "solway-demo.vercel.app", href: "https://solway-demo.vercel.app" },
       { label: "code", href: "https://github.com/dulgherustefan/solway" },
