@@ -61,6 +61,14 @@ export const work = [
     ],
   },
   {
+    id: "4seen",
+    name: "4seen",
+    stat: "Prototype",
+    sub: "HackStage 2026",
+    desc: "Command center that spots emergencies in festival crowds using the cameras a festival already has. It detects falls, fights, dangerous crushes and help signals in real time, then sends the nearest medic on the fastest route around the crowd; an operator confirms every alert. Runs on one GPU laptop, with faces blurred and no facial recognition. Built in 24 hours with team San Francisco for HackStage's Live & Festivals challenge; I built the whole technical side.",
+    links: [{ label: "code", href: "https://github.com/Circiii/Hackstage_SanFrancisco" }],
+  },
+  {
     id: "vianu-ai",
     name: "Vianu AI",
     stat: "Live",
