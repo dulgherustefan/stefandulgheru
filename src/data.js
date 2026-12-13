@@ -69,6 +69,17 @@ export const work = [
     links: [{ label: "code", href: "https://github.com/Circiii/Hackstage_SanFrancisco" }],
   },
   {
+    id: "solway",
+    name: "Solway",
+    stat: "Demo",
+    sub: "NASA Space Apps 2026",
+    desc: "Decision aid for astronauts on foot on Mars when something goes wrong and Earth is 22 minutes away. It plans walking routes to shelter on real HiRISE terrain, stress-tests each one with Monte Carlo runs of a suited walker (pace, heat, oxygen, falls, radiation dose) and shows the crew where to go and what is left on arrival. Built for NASA Space Apps 2026, Martian Map challenge, with team San Francisco; I built the whole technical side.",
+    links: [
+      { label: "solway-demo.vercel.app", href: "https://solway-demo.vercel.app" },
+      { label: "code", href: "https://github.com/dulgherustefan/solway" },
+    ],
+  },
+  {
     id: "vianu-ai",
     name: "Vianu AI",
     stat: "Live",
